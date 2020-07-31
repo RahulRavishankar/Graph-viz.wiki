@@ -1,7 +1,7 @@
 ## Graph Pathfinding Visualizer
 ### Breadth First Search
 <Description>\
-![alt-text](https://github.com/RahulRavishankar/Graph-viz/tree/master/examples/bfs.gif)
+![alt-text](https://github.com/RahulRavishankar/Graph-viz/tree/master/examples/gifgit.gif)
 
 ### Depth First Search
 <Description>\
